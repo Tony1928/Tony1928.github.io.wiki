@@ -2,6 +2,7 @@ import android
 
 droid = android.Android()
 
+<pre>
 ## python_helloworld.py
 ## Tested with python 2.6.5
 ##
@@ -49,6 +50,7 @@ droid = android.Android()
       what it sent, since it is doing a 'read' after the 'write'.
   
 """
+</pre>
 
 import urllib 
 import httplib
