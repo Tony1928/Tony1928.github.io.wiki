@@ -1,3 +1,35 @@
+
+.markdown-here-wrapper > p:first-of-type {
+  color: red;
+}
+<span style="color:orange;">Word up</span>
+
+´´´´Deprecated´´´´
+
+```json
+   // code for coloring
+```
+```json
+   // code for coloring
+```
+```html
+   // code for coloring
+```
+```js
+   // code for coloring
+```
+```css
+   // code for coloring
+```
+// etc.
+
+<head>
+<style>
+ .p {background-color: red;}  
+</style>
+</head>
+<p style='background-color:red'>This is some red text.</p>
+<p> ch14</p>
 <pre>    
 “Make it work, then
 make it beautiful, then if you really, really have to, make it fast.” He went on to
