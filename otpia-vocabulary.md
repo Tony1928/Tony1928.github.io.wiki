@@ -1,7 +1,13 @@
-
-.markdown-here-wrapper > p:first-of-type {
-  color: red;
-}
+<style>
+    .markdown-here-wrapper > p:first-of-type {
+       color: red;
+     }
+  .hi {
+  background: linear-gradient(225deg, lightpink, lightblue);
+  border: thick dotted purple;
+} 
+</style>
+Happy <span class="hi">Birthday</span> my friend!
 <span style="color:orange;">Word up</span>
 
 ´´´´Deprecated´´´´
@@ -29,7 +35,10 @@
 </style>
 </head>
 <p style='background-color:red'>This is some red text.</p>
-<p> ch14</p>
+<p class="p"> ch14</p>
+````html
+ch14
+````
 <pre>    
 “Make it work, then
 make it beautiful, then if you really, really have to, make it fast.” He went on to
@@ -45,4 +54,3 @@ and possibly sacrificing simplicity, readability, and maintainability
 tematic. Some problems may be obvious enough that they practically jump up and wave
 at you; but beyond that, you need to measure, establish base lines, look for bottlenecks,
 optimize, and then measure again to see whether performance has improved
-
