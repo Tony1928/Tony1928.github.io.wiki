@@ -1,3 +1,36 @@
+````
+Caveats and pitfalls
+vocabulary
+Many of them stuck with me
+with quadratic or exponential behaviour
+hung up
+masquerades
+willy-nilly
+with marshalling and unmarshalling of data
+subvert
+perilous way 
+transient child
+注意事項和陷阱
+詞彙
+他們中的許多堅持與我
+與二次或指數行為
+掛了
+化裝舞會
+不管三七二十一
+與編組和數據的解組
+顛覆
+危險方式
+短暫的孩子
+````
+
+
+
+
+
+
+
+
+
 <style>
     .markdown-here-wrapper > p:first-of-type {
        color: red;
